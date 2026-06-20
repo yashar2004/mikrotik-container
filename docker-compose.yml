@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: mikrotik-api
+    ports:
+      - "1323:1323"
+    environment:
+      - PORT=1323
+    restart: unless-stopped

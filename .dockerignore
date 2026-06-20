@@ -1,0 +1,10 @@
+git
+.git
+.gitignore
+.idea
+tmp
+.air.toml
+build-errors.log
+*.md
+LICENSE
+.claude

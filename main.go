@@ -25,5 +25,9 @@ func main() {
 		return c.JSON(200, body)
 	})
 
-	e.Logger.Fatal(e.Start(":1323"))
+	go func() {
+		e.Logger.Fatal(e.Start(":1323"))
+	}()
+
+	e.Logger.Fatal(e.StartTLS(":8443", "cert.pem", "key.pem"))
 }
